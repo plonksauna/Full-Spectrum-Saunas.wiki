@@ -14,26 +14,30 @@ Full Spectrum Saunas are a modern evolution of traditional saunas, using a combi
 **Heat Source:**
 
 **Traditional Sauna: **Heated rocks or electric stoves generate high-temperature air and humidity.
+
 **Full Spectrum Sauna:** Uses infrared light to directly heat the body, with less emphasis on air temperature.
 
 **Temperature:**
 
 **Traditional Sauna:** Operates at higher temperatures, typically ranging from 160°F to 200°F (71°C to 93°C).
+
 **Full Spectrum Sauna:** Operates at lower temperatures, usually between 120°F to 150°F (49°C to 66°C).
 
 **Humidity:**
 
 **Traditional Sauna:** Provides higher humidity levels due to water being poured over hot rocks.
+
 **Full Spectrum Sauna:** Offers lower humidity, creating a drier environment.
 
 **Sweating:**
 
 **Traditional Sauna: **Induces profuse sweating, primarily as a result of high air temperature.
+
 **Full Spectrum Sauna: **Promotes deep sweating by directly heating the body, even at lower air temperatures.
 
 **Detoxification:**
 
-Both saunas contribute to detoxification by promoting sweating and the elimination of toxins. Full Spectrum Saunas may offer a more efficient and comfortable detox experience.
+Both saunas contribute to detoxification by promoting sweating and the elimination of toxins. [Full Spectrum Saunas](https://www.innerlightsauna.com.au/collections/full-spectrum-infrared-sauna) may offer a more efficient and comfortable detox experience.
 
 **Cardiovascular Benefits:**
 
